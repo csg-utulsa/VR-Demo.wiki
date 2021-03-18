@@ -2,14 +2,14 @@
 
 ## University of Tulsa - CSG Volunteer Project 
 
-**Project Overview **
-\**Title:** VR Exploration Demo
-\ **Platform:** PC | VR-VIVE
-\ **Genre:** Simulation | Exploration
-\ **Rating:** E
-\ **Target Market:** 10+ 
+**Project Overview ** \
+**Title:** VR Exploration Demo \
+**Platform:** PC | VR-VIVE \
+**Genre:** Simulation | Exploration \
+**Rating:** E \
+**Target Market:** 10+ \
 
-**Simulation Overview:**\
+**Simulation Overview:** \
 Open-world exploration in Virtual Reality. The player/user will explore the terrain and interact with the environment. 
 
 **Instructions:** TBA
