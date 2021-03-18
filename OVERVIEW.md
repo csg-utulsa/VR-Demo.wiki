@@ -3,11 +3,11 @@
 ## University of Tulsa - CSG Volunteer Project 
 
 **Project Overview **
-* **Title:** VR Exploration Demo
-* **Platform:** PC / VR-VIVE
-* **Genre:** Simulation / Exploration
-* **Rating:** E
-* **Target Market:** 10+ 
+\**Title:** VR Exploration Demo
+\ **Platform:** PC | VR-VIVE
+\ **Genre:** Simulation | Exploration
+\ **Rating:** E
+\ **Target Market:** 10+ 
 
 **Simulation Overview:**\
 Open-world exploration in Virtual Reality. The player/user will explore the terrain and interact with the environment. 
@@ -25,4 +25,4 @@ Open-world exploration in Virtual Reality. The player/user will explore the terr
 * Jacob Sharp
 * Adam Tang
 
-*Akram Taghavi-Burris - Instructor/Scrum Master
+* Akram Taghavi-Burris - Instructor/Scrum Master
