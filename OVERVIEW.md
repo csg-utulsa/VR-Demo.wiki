@@ -21,3 +21,5 @@ Open-world exploration in Virtual Reality. The player/user will explore the terr
 * Betzaida Ortiz Rivas
 * Jacob Sharp
 * Adam Tang
+
+*Akram Taghavi-Burris - Instructor/Scrum Master
