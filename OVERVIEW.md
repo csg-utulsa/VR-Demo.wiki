@@ -1,7 +1,9 @@
 ![VR DEMO](https://github.com/csg-utulsa/VR-Demo/blob/main/doc-imgs/vr-demo.jpg)
 
-**Title:** VR Exploration Demo``
+**Title:** VR Exploration Demo
+
 **Platform:** PC / VR-VIVE
+
 **Genre: ** Simulation / Exploration
 **Rating:** E
 **Target Market:** 10+ 
