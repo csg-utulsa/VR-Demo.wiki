@@ -1,9 +1,3 @@
-Title:
-Creator: 
-Platform: 
-Genre: 
-Rating:
-Target Market: 
-Game Overview:  Open with your x-statement
-Published/Updated Date: 
-Instructions:
+![VR DEMO](https://github.com/csg-utulsa/VR-Demo/blob/main/doc-imgs/vr-demo.jpg)
+# TABLE OF CONTENTS
+* [[OVERVIEW]]
