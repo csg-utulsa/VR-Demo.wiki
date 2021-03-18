@@ -6,7 +6,7 @@
 **Platform:** PC | VR-VIVE \
 **Genre:** Simulation | Exploration \
 **Rating:** E \
-**Target Market:** 10+ \
+**Target Market:** 10+ 
 
 **Simulation Overview:** \
 Open-world exploration in Virtual Reality. The player/user will explore the terrain and interact with the environment. 
