@@ -19,6 +19,7 @@ Open-world exploration in Virtual Reality. The player/user will explore the terr
 
 **Student Team**
 * Brennan Crowder
+* Morgan Dunn
 * Lucas Pickett 
 * Betzaida Ortiz Rivas
 * Jacob Sharp
