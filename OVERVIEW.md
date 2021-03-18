@@ -2,7 +2,6 @@
 
 ## University of Tulsa - CSG Volunteer Project 
 
-**Project Overview ** \
 **Title:** VR Exploration Demo \
 **Platform:** PC | VR-VIVE \
 **Genre:** Simulation | Exploration \
